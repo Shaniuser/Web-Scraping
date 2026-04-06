@@ -1,0 +1,19 @@
+# requirements.txt
+fastapi
+uvicorn[standard]
+gunicorn
+sqlalchemy
+pydantic-settings
+passlib[bcrypt]
+python-jose[cryptography]
+celery
+redis
+alembic
+psycopg2-binary
+websockets
+
+# Testing dependencies
+pytest
+pytest-asyncio
+httpx
+factory-boy
